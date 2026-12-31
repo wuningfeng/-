@@ -1,0 +1,15 @@
+﻿Z5II 救援文件（ZFlashCore SAPP payload）
+
+文件：SAPPLED.BIN（与 SAPP-Z5II-0.2.1.bin 相同）
+大小：293,572 B
+SHA-256：4d1898839f70b3fb8b8ff306d1067be747bca7957528e9a212f15f1d542a252b
+
+使用方法：
+1. 使用单独一张 MBR 分区表、分区1为 FAT32、分区1启动标志 0x80 的 SD 卡（不能用日常 exFAT 相机卡直接放文件）。
+2. 卡根目录只放一个 SAPPLED*.BIN（建议用本目录的 SAPPLED.BIN），不要同时放多个 SAPPLED 文件。
+3. 卡插入相机 SD 槽 1（按 ZFlash 开发者确认的槽位）。
+4. 关机状态下按住 M（取景器左侧小按钮）+ AF-ON + 快门全按约 2 秒后开机，USB 连接电脑。
+5. 电脑打开 ZFlashKit，进入 Recovery / 恢复功能，选择官方或已知正常固件写回；过程中不要断电/拔线。
+6. 恢复后关机，移除救援卡或删除 SAPPLED*.BIN，再正常开机。
+
+注意：SAPPLED.BIN 本身不是固件，只是让相机进入 USB 服务模式的启动程序；必须配合电脑端 ZFlashKit 和要写回的固件使用。
